@@ -7,24 +7,24 @@ class RenderExperience extends Component {
     render() {
         return(
             // wraps entire experience section
-            <div class="row">
-                <div class="col col--2 print-title-col">
-                    <h2 class="resumeH2">
+            <div className="row">
+                <div className="col col--2 print-title-col">
+                    <h2 className="resumeH2">
                         {experience.experience_section_name}
                     </h2>
                 </div>
                 {/* wrap experience section minus heading */}
-                <div class="col print-content-col experience-jobs">
+                <div className="col print-content-col experience-jobs">
                 {
                     experience.subsection.map((subsection) => {
                         return(
                             // wrap each company
-                            <div class="protect-break">
+                            <div className="protect-break">
                                 <h2>
                                     {subsection.subsection_name}
                                 </h2>
                                 {/* wrap each job */}
-                                <div class="entry">
+                                <div className="entry">
                                     
                                         {subsection.job.map((list) => {
                                                 return(
@@ -36,7 +36,7 @@ class RenderExperience extends Component {
                                                             <h3>
                                                                 {foo.job_title}
                                                             </h3>
-                                                            <p class="resume-experience-tenure">
+                                                            <p className="resume-experience-tenure">
                                                                 {foo.tenure}
                                                             </p>
                                                             </div>

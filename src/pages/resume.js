@@ -11,7 +11,7 @@ export default function render() {
     return(
         <>
             <Layout>
-                <main class="container container--fluid margin-vert--lg">
+                <main className="container container--fluid margin-vert--lg">
                     <PrintPdf />
                     {/* <PrintOther /> */}
                     {/* <div class="row">

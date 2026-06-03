@@ -12,7 +12,7 @@ class RenderApiReference extends Component {
                     apiData.map((apiData) => {
                         return(
                             // wraps each endpoint
-                            <div class="card margin-vert--lg padding--lg">
+                            <div className="card margin-vert--lg padding--lg">
                                 <h3>
                                     {apiData.endpoint}
                                 </h3>

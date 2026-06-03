@@ -20,7 +20,7 @@ class PrintPdf extends React.PureComponent {
   render() {
     return (
       <div>
-        <div class="print-button-wrapper">
+        <div className="print-button-wrapper">
         <ReactToPrint
           trigger={() => {
             // NOTE: could just as easily return <SomeComponent />. Do NOT pass an `onClick` prop

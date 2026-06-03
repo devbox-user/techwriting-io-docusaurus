@@ -7,29 +7,29 @@ class RenderSkills extends Component {
     render() {
         return(
             // wraps whole skills section
-            <div class="row  margin-top--lg">
-                <div class="col col--2 print-title-col">
-                    <h2 class="resumeH2">
+            <div className="row  margin-top--lg">
+                <div className="col col--2 print-title-col">
+                    <h2 className="resumeH2">
                         {skills.skills_section_name}
                     </h2>
                 </div>
                 {/* wraps all skills listings */}
-                <div class="col row padding-horiz--none skills-list print-content-col">
+                <div className="col row padding-horiz--none skills-list print-content-col">
                     {
                         skills.subsection.map((subsection) => {
                             return(
                                 // wraps single skill type
-                                <div class="col col--6 protect-break print-skill">
-                                    <h2 class="protect-break">
+                                <div className="col col--6 protect-break print-skill">
+                                    <h2 className="protect-break">
                                         {subsection.subsection_name}
                                     </h2>
                                     {/* wraps skills list */}
-                                    <div class="entry protect-break">
+                                    <div className="entry protect-break">
                                         <ul>
                                             { 
                                                 subsection.subsection_list.map((list) => {
                                                     return(
-                                                        <li class="skills">
+                                                        <li className="skills">
                                                             {list}
                                                         </li>
                                                     );    

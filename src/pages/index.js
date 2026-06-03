@@ -15,9 +15,9 @@ function HomepageHeader() {
         {/* <Avatar /> */}
         <h1 className="hero__title">{siteConfig.title}</h1>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons} class="container">
-        <div class="hero-buttons-container">
-          <div class="hero-buttons">
+        <div className={styles.buttons} className="container">
+        <div className="hero-buttons-container">
+          <div className="hero-buttons">
             <Link
               className="button button--secondary button--lg margin--sm"
               to="/resume">
@@ -29,7 +29,7 @@ function HomepageHeader() {
               See sample works
             </Link>
             </div>
-            <div class="hero-buttons">
+            <div className="hero-buttons">
             <Link
               className="button button--secondary button--lg margin--sm"
               to="https://www.linkedin.com/in/nwilson512">
@@ -46,9 +46,9 @@ function HomepageHeader() {
 
 function Avatar() {
   return(
-    <div class="avatar avatar--vertical">
+    <div className="avatar avatar--vertical">
     <img
-      class="avatar__photo avatar__photo--xl margin-bottom--lg"
+      className="avatar__photo avatar__photo--xl margin-bottom--lg"
       src="/img/headshot.jpeg"
     />
     {/* <div class="avatar__intro">

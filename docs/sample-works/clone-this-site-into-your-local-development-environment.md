@@ -98,7 +98,7 @@ If you're not installing a new Statamic site, but instead cloning an existing si
     valet restart
     ```
 
-{{# It may not be necessary to run the installer from a cloned site #}}
+{/* It may not be necessary to run the installer from a cloned site */}
 
 8. In your browser, run the Statamic installer by navigating to:
 
